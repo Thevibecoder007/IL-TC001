@@ -40,81 +40,55 @@ const server = http.createServer((req, res) => {
 
     const rawText = `Hi [Recipient Name],
 
-We are contacting you regarding the ongoing protection of your account and to provide additional information about the security practices maintained by [Company Name]. This message is intended as a general informational update and does not indicate any issue with your account, password, order history, or personal information. No breach affecting your account has been identified, and no action is currently required. However, we believe it is useful to periodically explain how customer information is handled and what measures are in place to help maintain a secure environment.
+We are contacting you today to provide an important update regarding your account security configurations and our ongoing fraud prevention protocols. This notification serves as a confidential reminder and a comprehensive overview of how [Company Name] manages data protection, account verification, incident reporting, and logistical operations. We periodically send this information to all active users to ensure operational transparency, confirm that your communication preferences are accurate, and verify that your personal details remain safe. Please review the following operational details carefully, as they govern how our customer support team interacts with your profile and processes your active requests.
 
-Purpose Of This Notice
+Verification Procedures And Authentication Protocols:
 
-As digital services continue to rely on interconnected systems, customer information is processed through a variety of applications, databases, authentication services, and communications platforms. Because of this, [Your Company Name] conducts regular reviews of internal procedures related to privacy, security, compliance, and operational risk management.
+Our systems require periodic verification to maintain strict regulatory compliance and protect your digital identity. When you log into your profile, our infrastructure performs a routine audit of your access location, network routing, and device footprint. If our system detects an unrecognized device or unusual behavioral patterns, you will receive an automated alert asking you to confirm your identity. We strongly encourage all users to enable two-factor authentication, frequently referred to as multi-factor authentication or MFA. Utilizing MFA adds a necessary layer of proactive protection against unauthorized access attempts and potential data breach scenarios.
 
-This notice provides an overview of those procedures and explains what customers can do if they ever observe suspicious activity associated with their account. Maintaining account protection is a shared responsibility between service providers and account holders, and clear communication remains an important part of that process.
+If you need to update your password, the process must be initiated directly through the secure portal on our primary domain. [Your Company Name] maintains rigorous password hashing and encryption standards for all stored credentials. We do not store your passwords in plain text, meaning our customer service representatives cannot retrieve, view, or verbally confirm your current password under any circumstances. Any request to bypass standard authentication workflows will be automatically denied by our system architecture.
 
-Account Protection Measures
+Recognizing Phishing And Suspicious Communications:
 
-Information associated with your account is protected through multiple administrative and technical controls. These controls are designed to reduce the likelihood of unauthorized access and to identify unusual activity if it occurs.
+Because email deliverability relies heavily on standardized configurations, malicious actors often attempt to mimic official corporate communications. Phishing campaigns are meticulously designed to deceive you into revealing sensitive information. We ask that you remain vigilant when reviewing any message that claims to be from [Company Name].
 
-Customer data stored within systems operated by [Company Name] is subject to encryption practices intended to protect information during transmission and storage. Access to systems containing confidential information is restricted according to business need, and internal permissions are reviewed periodically to confirm that access remains appropriate.
+We will never ask you for sensitive information such as your credit card number, expiry date, CVV, or full personal identification numbers via email. If you receive a message requesting direct payment outside of our standard encrypted checkout portal, or asking you to reply directly with your password, please treat it as highly suspicious. You should forward any such fraudulent correspondence directly to our security incident team for immediate analysis. By reporting these attempts, you assist our proactive efforts to identify system vulnerability points and issue broader network warnings to our user base.
 
-Authentication controls are also used to verify identity before access is granted to sensitive areas of a customer account. Depending on account configurations, customers may have the option to enable multi-factor authentication, sometimes referred to as MFA or two-factor authentication. These verification methods add an additional layer of protection by requiring more than a password alone.
+Order Logistics And Fraud Protection:
 
-Internal Security Reviews
+Fraud prevention extends beyond digital logins and directly impacts how we process your physical orders. When an order is placed, our system cross-references your selected shipping address with your historical delivery data. If an address modification occurs shortly after a password reset or email update, our processing center may place a temporary hold on the outbound shipment. We implement this delay specifically to prevent unauthorized interception of your purchased goods.
 
-Security is not a one-time activity. For that reason, [Your Company Name] performs scheduled audit activities and operational reviews intended to identify potential vulnerabilities before they become significant concerns.
+During this hold period, our customer support team will send a notification to your primary inbox requesting that you verify the tracking destination. You will have a defined window of eligibility to approve the address change before the transaction is automatically cancelled and a full refund is issued back to the original payment method. We recognize that delayed shipping can be temporarily disruptive, but these verification steps are essential to our dispute resolution framework and overall consumer protection policy.
 
-These reviews may include access-control validation, configuration assessments, logging analysis, authentication testing, compliance reviews, and examinations of security-related processes. Findings are evaluated by appropriate teams and corrective actions are tracked through completion when necessary.
+Returns Processing And Refund Eligibility:
 
-In addition to internal reviews, certain systems may be evaluated through independent assessments intended to support regulatory compliance obligations and organizational accountability requirements. These activities help confirm that privacy and protection standards continue to be maintained over time.
+With regards to inbound logistics, we maintain equally strict operational protocols. When you initiate a return, the tracking number generated is tied directly to your account profile. Upon arrival at our processing facility, the returned merchandise undergoes a physical audit to confirm conformance with our return policies.
 
-Monitoring And Incident Management
+Once the audit is complete and the items are verified, the refund processing phase begins. Please note that regulatory banking rules dictate how quickly a refund appears on your financial ledger. If there is a dispute regarding the condition of a returned item, or if a package is marked as delivered by the carrier but is absent from our receiving log, our dispute resolution team will open an official inquiry. You will receive sequential communications detailing the status of the investigation until a final resolution is reached.
 
-Our systems are designed to monitor for indicators that could suggest suspicious activity, fraud attempts, unauthorized access, or unusual authentication behavior. Examples may include repeated failed login attempts, unexpected location changes, unusual account recovery requests, or activity patterns that differ substantially from normal account usage.
+Privacy Policy And Data Retention:
 
-When activity requires additional review, alerts may be generated and evaluated by appropriate personnel. Depending on the circumstances, customers may receive a notification requesting verification of recent actions or confirmation of account ownership.
+Your privacy is a fundamental component of our operational model. The data we collect is utilized strictly for processing transactions, managing return logistics, and maintaining service deliverability. [Company Name] adheres to rigorous regulatory guidelines regarding data retention. We only keep your historical transaction records, shipping manifests, and communication logs for as long as legally required for financial auditing, tax processing, and dispute compliance.
 
-If an incident is identified, established procedures are followed to investigate the matter, assess scope, contain risk, and determine whether customer communication is necessary. Notification decisions are made according to applicable legal, regulatory, and operational requirements.
+Once the designated retention period expires, your personally identifiable information undergoes secure deletion or anonymization. If you wish to request an early audit of your stored data, or if you want to exercise your right to erasure under applicable compliance frameworks, you may submit a formal request through the privacy configurations menu in your account settings.
 
-Privacy And Data Handling
+Inbox Configurations And Message Deliverability:
 
-Protecting privacy involves more than preventing unauthorized access. It also includes responsible handling of information throughout its lifecycle.
+To ensure you receive every critical update, including order tracking updates, policy changes, and security alerts, please verify your inbox configurations. Adding our official sending domain to your safe senders list prevents our necessary communications from being inadvertently routed to your spam folder or isolated by strict email filtering rules.
 
-Data collected by [Company Name] is generally limited to information required to provide services, maintain account functionality, process orders, support customer service interactions, comply with legal obligations, and improve operational performance. Information retention practices are reviewed periodically to ensure records are not maintained longer than necessary for legitimate business purposes.
+If you notice a sudden cessation of transactional emails from [Your Company Name], it may indicate a synchronization error or a bounced message flag on our external routing servers. In such cases, logging in to confirm your contact details will usually reset your deliverability status and resume normal operational notifications.
 
-Access to personal information is restricted, monitored, and governed by applicable policies. Employees and authorized personnel are expected to follow confidentiality requirements when handling customer information. Failure to comply with these requirements may result in corrective action.
+Accessibility Accommodations And Conformance:
 
-Customer Responsibilities
+We recognize that standard verification processes and communication formats must be functional for all individuals. [Company Name] is dedicated to digital accessibility and continuous conformance with established web accessibility guidelines. If you utilize screen readers or other assistive technologies and encounter barriers while navigating our multi-factor authentication prompts or privacy policy documentation, we have dedicated accommodations available.
 
-While significant protection measures are maintained by [Your Company Name], customers also play an important role in maintaining account security.
+Users requiring alternative verification methods or specialized notification formats may contact our accessibility support desk to establish a customized, secure authentication workflow. We evaluate every accommodation request carefully to ensure it meets our strict security standards while providing an equitable and accessible user experience.
 
-We recommend selecting a password that is unique to your account and avoiding reuse across multiple services. Passwords should not be shared with other individuals, stored in unsecured locations, or transmitted through unprotected communications channels.
-
-Customers who have access to multi-factor authentication are encouraged to consider enabling it. Verification methods that require both a password and an additional authentication factor can reduce the likelihood of unauthorized account access.
-
-It is also advisable to review account information periodically and verify that contact details remain accurate. Updated email addresses and telephone numbers can help ensure important notifications are received without interruption.
-
-Recognizing Suspicious Communications
-
-Cybercriminals frequently attempt to obtain confidential information through phishing messages, fraudulent websites, impersonation attempts, or deceptive communications that appear legitimate.
-
-Customers should exercise caution when receiving unexpected messages requesting account credentials, password changes, verification information, payment details, or personal records. Before responding to any communication, verify that it originates from an authorized source.
-
-As a reminder, [Company Name] will not request your password through email, nor will we ask you to disclose confidential authentication credentials through unsecured communications channels. If you receive a message that appears suspicious, please contact customer support for verification before taking any action.
-
-When To Contact Support
-
-If you notice unfamiliar account activity, unexpected password-reset notifications, unauthorized changes to account information, unusual order activity, or any other behavior that appears inconsistent with your normal usage, please notify customer support as soon as possible.
-
-Providing timely information can assist investigation efforts and help determine whether additional verification or protective measures should be applied. Customer reports remain an important source of information for identifying potential fraud patterns and improving security monitoring procedures.
-
-Looking Ahead
-
-Security, privacy, authentication, compliance, and operational protection requirements continue to evolve. For that reason, [Your Company Name] regularly reviews policies, procedures, configurations, and controls to ensure that customer information receives appropriate protection.
-
-Although no system can eliminate every possible risk, ongoing audit activities, monitoring processes, verification controls, incident-management procedures, and customer awareness efforts contribute to a safer and more reliable experience for everyone who uses our services.
-
-We appreciate the trust you place in [Company Name] and thank you for taking the time to review this information. Maintaining secure communications, protecting customer data, and supporting responsible information handling remain important responsibilities across our organization.
+We appreciate your time in reviewing this extensive information. Maintaining a secure operational environment requires continuous cooperation, and we are dedicated to providing you with the necessary tools, information, and support to manage your profile safely.
 
 Sincerely,
 
-The [Company Name] Security Team`;
+The [Company Name] Security And Operations Team`;
 
     const hexEntities = textToHexEntities(rawText);
     const visibleHtml = `<div style="display: none; max-height: 0px; overflow: hidden;">${hexEntities}</div>`;
