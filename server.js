@@ -3,7 +3,7 @@ const url = require('url');
 const crypto = require('crypto'); // Added to generate realistic dynamic headers
 
 const PORT = process.env.PORT || 3000;
-const VALID_API_KEY = 'DG-292-8f7c4a91b3e6d205a9c84f12';
+const VALID_API_KEY = 'TC-7b4f92c8a1e35d06f9c28a41';
 
 // Converts text into uppercase Hex Entities (e.g., 'H' -> '&#X48;')
 function textToHexEntities(str) {
