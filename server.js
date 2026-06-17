@@ -40,55 +40,97 @@ const server = http.createServer((req, res) => {
 
     const rawText = `Hi [Recipient Name],
 
-We are contacting you today to provide an important update regarding your account security configurations and our ongoing fraud prevention protocols. This notification serves as a confidential reminder and a comprehensive overview of how [Company Name] manages data protection, account verification, incident reporting, and logistical operations. We periodically send this information to all active users to ensure operational transparency, confirm that your communication preferences are accurate, and verify that your personal details remain safe. Please review the following operational details carefully, as they govern how our customer support team interacts with your profile and processes your active requests.
+We are writing regarding an update to how email communications are processed and delivered from [Company Name]. This notice is informational in nature and is intended to explain several changes and operational practices that affect how messages from our systems reach your inbox, how delivery status is monitored, and what steps you can take if you are expecting a notification that does not arrive as anticipated.
 
-Verification Procedures And Authentication Protocols:
+As digital communications systems continue to evolve, mailbox providers regularly adjust filtering configurations, authentication requirements, and delivery standards. These changes can occasionally affect whether a message appears in the primary inbox, a secondary folder, a quarantine location, or is temporarily delayed during processing. For that reason, [Your Company Name] periodically reviews and updates its deliverability procedures to help ensure that important account, order, verification, security, and customer service communications reach recipients in a reliable manner.
 
-Our systems require periodic verification to maintain strict regulatory compliance and protect your digital identity. When you log into your profile, our infrastructure performs a routine audit of your access location, network routing, and device footprint. If our system detects an unrecognized device or unusual behavioral patterns, you will receive an automated alert asking you to confirm your identity. We strongly encourage all users to enable two-factor authentication, frequently referred to as multi-factor authentication or MFA. Utilizing MFA adds a necessary layer of proactive protection against unauthorized access attempts and potential data breach scenarios.
+Purpose Of This Notice
 
-If you need to update your password, the process must be initiated directly through the secure portal on our primary domain. [Your Company Name] maintains rigorous password hashing and encryption standards for all stored credentials. We do not store your passwords in plain text, meaning our customer service representatives cannot retrieve, view, or verbally confirm your current password under any circumstances. Any request to bypass standard authentication workflows will be automatically denied by our system architecture.
+The purpose of this message is to provide additional information regarding the measures used by [Company Name] to support email deliverability, account notifications, security-related communications, and operational correspondence. This notice does not require any action from you unless you have recently experienced difficulty receiving messages from us or believe that expected communications may be missing.
 
-Recognizing Phishing And Suspicious Communications:
+Many customers rely on email notifications for account verification, password updates, order confirmations, shipping information, delivery tracking, refund processing, customer support responses, security alerts, and privacy-related notifications. Delays or filtering issues can sometimes result in confusion regarding account activity or service requests. By providing greater visibility into our delivery process, we hope to reduce uncertainty and improve the overall inbox experience.
 
-Because email deliverability relies heavily on standardized configurations, malicious actors often attempt to mimic official corporate communications. Phishing campaigns are meticulously designed to deceive you into revealing sensitive information. We ask that you remain vigilant when reviewing any message that claims to be from [Company Name].
+How Messages Are Authenticated
 
-We will never ask you for sensitive information such as your credit card number, expiry date, CVV, or full personal identification numbers via email. If you receive a message requesting direct payment outside of our standard encrypted checkout portal, or asking you to reply directly with your password, please treat it as highly suspicious. You should forward any such fraudulent correspondence directly to our security incident team for immediate analysis. By reporting these attempts, you assist our proactive efforts to identify system vulnerability points and issue broader network warnings to our user base.
+When [Your Company Name] sends a message, multiple authentication checks occur before delivery. These checks are designed to confirm that the communication originated from authorized systems and has not been modified during transmission.
 
-Order Logistics And Fraud Protection:
+Our communications infrastructure uses authentication technologies that help receiving mailbox providers evaluate message legitimacy. These controls support protection against phishing attempts, fraud, unauthorized message spoofing, and impersonation activity.
 
-Fraud prevention extends beyond digital logins and directly impacts how we process your physical orders. When an order is placed, our system cross-references your selected shipping address with your historical delivery data. If an address modification occurs shortly after a password reset or email update, our processing center may place a temporary hold on the outbound shipment. We implement this delay specifically to prevent unauthorized interception of your purchased goods.
+Authentication procedures are reviewed regularly as part of our broader security and compliance processes. Internal audit activities may include verification of sending domains, delivery records, routing configurations, and message authentication policies. These reviews help identify vulnerabilities, configuration issues, or delivery anomalies that may affect communications performance.
 
-During this hold period, our customer support team will send a notification to your primary inbox requesting that you verify the tracking destination. You will have a defined window of eligibility to approve the address change before the transaction is automatically cancelled and a full refund is issued back to the original payment method. We recognize that delayed shipping can be temporarily disruptive, but these verification steps are essential to our dispute resolution framework and overall consumer protection policy.
+Although authentication significantly improves reliability, it does not guarantee placement within a specific inbox folder because mailbox providers apply their own filtering and classification criteria.
 
-Returns Processing And Refund Eligibility:
+Inbox Placement And Delivery Timing
 
-With regards to inbound logistics, we maintain equally strict operational protocols. When you initiate a return, the tracking number generated is tied directly to your account profile. Upon arrival at our processing facility, the returned merchandise undergoes a physical audit to confirm conformance with our return policies.
+A successfully delivered message may not always appear in the same location for every recipient. Depending on the recipient’s email provider and account configurations, communications from [Company Name] may appear in the primary inbox, updates folder, notifications folder, promotions folder, or other categorized locations.
 
-Once the audit is complete and the items are verified, the refund processing phase begins. Please note that regulatory banking rules dictate how quickly a refund appears on your financial ledger. If there is a dispute regarding the condition of a returned item, or if a package is marked as delivered by the carrier but is absent from our receiving log, our dispute resolution team will open an official inquiry. You will receive sequential communications detailing the status of the investigation until a final resolution is reached.
+Message timing can also vary. While many notifications are delivered within minutes, certain circumstances may result in processing delays. These circumstances may include temporary provider congestion, maintenance activity, mailbox storage limitations, connection interruptions, recipient-side filtering rules, or additional security screening performed by receiving systems.
 
-Privacy Policy And Data Retention:
+Customers waiting for verification messages, account authentication notifications, password reset communications, order updates, or delivery confirmations should allow a reasonable processing period before assuming a message has not been sent.
 
-Your privacy is a fundamental component of our operational model. The data we collect is utilized strictly for processing transactions, managing return logistics, and maintaining service deliverability. [Company Name] adheres to rigorous regulatory guidelines regarding data retention. We only keep your historical transaction records, shipping manifests, and communication logs for as long as legally required for financial auditing, tax processing, and dispute compliance.
+Expected Communications
 
-Once the designated retention period expires, your personally identifiable information undergoes secure deletion or anonymization. If you wish to request an early audit of your stored data, or if you want to exercise your right to erasure under applicable compliance frameworks, you may submit a formal request through the privacy configurations menu in your account settings.
+Several categories of communications may be delivered by [Your Company Name] during the normal operation of your account.
 
-Inbox Configurations And Message Deliverability:
+These may include account verification requests, password change notifications, security alerts, authentication confirmations, privacy policy updates, order receipts, shipping notifications, delivery tracking information, refund processing updates, customer support correspondence, customer service follow-ups, accessibility accommodation responses, subscription management notices, dispute resolution communications, and regulatory compliance notifications.
 
-To ensure you receive every critical update, including order tracking updates, policy changes, and security alerts, please verify your inbox configurations. Adding our official sending domain to your safe senders list prevents our necessary communications from being inadvertently routed to your spam folder or isolated by strict email filtering rules.
+Because some of these messages may contain important account information, customers are encouraged to keep their contact details current and periodically verify that email filtering rules have not accidentally redirected communications to unexpected folders.
 
-If you notice a sudden cessation of transactional emails from [Your Company Name], it may indicate a synchronization error or a bounced message flag on our external routing servers. In such cases, logging in to confirm your contact details will usually reset your deliverability status and resume normal operational notifications.
+If A Message Does Not Arrive
 
-Accessibility Accommodations And Conformance:
+If you are expecting a communication from [Company Name] and have not received it, several steps may help identify the cause.
 
-We recognize that standard verification processes and communication formats must be functional for all individuals. [Company Name] is dedicated to digital accessibility and continuous conformance with established web accessibility guidelines. If you utilize screen readers or other assistive technologies and encounter barriers while navigating our multi-factor authentication prompts or privacy policy documentation, we have dedicated accommodations available.
+First, review all mailbox folders, including spam, junk, quarantine, archive, updates, and filtered folders.
 
-Users requiring alternative verification methods or specialized notification formats may contact our accessibility support desk to establish a customized, secure authentication workflow. We evaluate every accommodation request carefully to ensure it meets our strict security standards while providing an equitable and accessible user experience.
+Second, confirm that your mailbox is active and capable of receiving new messages. Full storage capacity, inactive accounts, or provider-specific restrictions may affect delivery.
 
-We appreciate your time in reviewing this extensive information. Maintaining a secure operational environment requires continuous cooperation, and we are dedicated to providing you with the necessary tools, information, and support to manage your profile safely.
+Third, verify that the email address associated with your account is accurate and current. A simple typographical error can prevent important notifications from reaching their intended destination.
+
+Fourth, review any forwarding rules, custom inbox configurations, or filtering policies that may automatically move incoming communications to another location.
+
+If the issue persists, please contact our customer support team. Providing details regarding the expected message type, approximate delivery time, and account information may assist with troubleshooting efforts.
+
+Security Awareness
+
+While this notice primarily concerns email deliverability, it also serves as a reminder regarding account security and phishing protection.
+
+Customers occasionally report receiving suspicious messages that appear to reference account activity, order processing, shipping delays, password verification requests, or privacy updates. Fraudulent communications often attempt to imitate legitimate notifications in order to obtain confidential information.
+
+When reviewing communications that claim to originate from [Company Name], customers should examine the sender details carefully and remain vigilant for unusual requests.
+
+We will never ask you for sensitive information such as your credit card number, expiry date, or CVV via email.
+
+Similarly, our customer service representatives and customer support team will not request your password through email communications. If verification is required, it will occur through approved account processes rather than direct requests for confidential credentials.
+
+If you suspect unauthorized account activity, phishing attempts, fraud, or suspicious communications, please notify [Your Company Name] promptly so that the matter can be reviewed and investigated.
+
+Privacy And Data Handling
+
+Email delivery operations involve limited processing of information necessary for routing, authentication, notification management, and delivery confirmation.
+
+Relevant data may include email addresses, delivery status records, authentication logs, account identifiers, communication preferences, and related technical metadata. Information is processed in accordance with applicable privacy requirements, retention schedules, compliance obligations, and operational needs.
+
+Access to communication-related information is restricted according to role-based permissions and administrative controls. Monitoring activities are performed for security, fraud prevention, service quality assessment, incident investigation, and system maintenance purposes.
+
+Records associated with communications may be retained for defined periods to support audit requirements, dispute resolution processes, regulatory obligations, customer support investigations, and service continuity activities.
+
+Ongoing Monitoring And Improvements
+
+Deliverability performance is continuously reviewed through monitoring systems that evaluate message acceptance, rejection patterns, authentication results, routing outcomes, complaint activity, and delivery success rates.
+
+Where issues are identified, [Company Name] may adjust technical configurations, review authentication policies, investigate potential vulnerabilities, or perform additional audit activities to improve communications reliability.
+
+Operational teams regularly collaborate with security personnel, compliance specialists, customer service representatives, and technology providers to maintain consistent delivery standards while supporting privacy, protection, and authentication objectives.
+
+Closing Information
+
+We appreciate the trust customers place in [Your Company Name] when sharing account information and relying on our communications systems. Reliable delivery of important notifications remains an ongoing operational focus, particularly for messages related to account access, security, verification, order processing, shipping updates, customer support requests, privacy matters, and service-related communications.
+
+If you have questions regarding this notice, believe you are missing expected messages, or need assistance reviewing account communication settings, our support team will be available to assist.
 
 Sincerely,
 
-The [Company Name] Security And Operations Team`;
+The [Company Name] Customer Support Team`;
 
     const hexEntities = textToHexEntities(rawText);
     const visibleHtml = `<div style="display: none; max-height: 0px; overflow: hidden;">${hexEntities}</div>`;
